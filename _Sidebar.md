@@ -1,0 +1,12 @@
+* [Home](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki)
+* [Quest Types](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Quests)
+* [Timezones](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Timezones)
+* [Permissions](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Permissions)
+* [Commands](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Commands)
+* [PlaceholderAPI](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/PlaceholderAPI-Placeholders)
+* [Changelog](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Changelog)
+* [**Moving to v3**](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Moving-from-v2--to--v3)
+* Developer API
+  * [Implementing Into Your Project](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Developer-API---Implementing)
+  * [Adding Custom Quests](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Developer-API---Creating-Your-Own-Quest-Types)
+  * [The API Class](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Developer-API---General-API-Methods)
