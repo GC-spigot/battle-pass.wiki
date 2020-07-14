@@ -1,0 +1,58 @@
+### Changelog
+This page details all of the changes that are made to the plugin in each version and any other information that you may need with each update. Take a look here if you want to see if something has been fixed.
+
+## Updates
+
+#### `3.2 - Additions, Fixes & 1.16 Support`
+
+**Added:**
+ * Added 1.16 support (Upgrading armour to netherite will not work as of now - It's a Spigot limitation, there's nothing we can do).
+ * `/bpa progress daily quest <player> <quest id> <amount>` will now issue the appropriate messages.
+ * Added command to view a player's statistics.
+ * Added UserLoadEvent to the API
+ * Added `/bpa bypass locked quests <player>` command to unlock all weeks in advance for a player.
+ * Added optional locked-week-item to quest-overview menu.
+ * Cleaning up code with a cleaner library. 
+ * Added glow option to items.
+ * Added `%tier%` placeholder to tier-up actions.
+ * Added Cluescrolls quests
+ * Added The Lab quests
+ * Added Skillapi quests
+ * Added Shopkeeper quests
+
+**Fixed:**
+ * An attempt to fix concurrency issues causing data issues (repeated keys in a user's data).
+ * Fixed bug with fishing quest.
+ * Fixed user delete command.
+ * Fixed lang.yml not reloading.
+ * Fixed with message actions being forced lowercase.
+ * Fix set points command not executing the appropriate computations.
+
+Release Date: 11/07/2020<br/>
+**Notes:** For the stats command, apply [these lang.yml changes](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/commit/dc258fd1efd1296697b03882476a60a3ea5c5120)
+
+***
+
+#### `3.1 - Additions & Fixes`
+
+**Added:**
+ * `ground-move` quest -> Combines the sneak, sprint and walk quests into one.
+ * `chat-stripped` quest -> Chat text without colours to fix certain chat plugins. Use this if having issues with chat colours.
+ * Actions executed on tier up.
+ * Require previous week to be completed (queuedMissions)
+ * You can now disable daily quests entirely.
+ * Sound action
+ * Made sure the %week% placeholder does not go over the max amount of weeks and added finished option to the lang.yml
+ * Close inventory action `[menu]{close}`
+ * Per quest world whitelist and blacklist (global will still take effect).
+ * `[message]{text}` action to players.
+ * Option to delay the claim rewards message on login.
+
+**Fixed:**
+ * Fixed issues with progress quest command / made it more error-resilient (going over max progress)
+ * Fixed lock previous weeks disabling some quests.
+ * Other misc issues.
+
+Release Date: 27/06/2020<br/>
+**Updating:** All config changes are optional in this version, but you may benefit from adding them. Click [here](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/commit/86ef3700f6577e5d403f08bc41383a70a51e7356) to view the new additions.<br/>
+**Notes:** We will soon be adding more wiki contents for things like actions, quest options and all the external quest variables, but this will take time. We are also working on **1.16.x support** for v3.2 as well as recoding our whole material system (this will improve efficiency and also fix issues with crops).
