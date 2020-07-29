@@ -24,7 +24,11 @@ This page details all of the changes that are made to the plugin in each version
  * Fixed API events.
 
 Release Date: 29/07/2020<br/>
-Notes: none
+Notes: For the season finished options, add the following.
+```yaml
+season-finished:
+  stop-daily-quests: false # Whether once the season is finished, daily quests will stop being rolled / progress not counted.
+```
 ***
 
 #### `3.2 - Additions, Fixes & 1.16 Support`
