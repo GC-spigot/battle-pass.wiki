@@ -6,10 +6,22 @@ This page details all of the changes that are made to the plugin in each version
 #### `3.3 - Additions & Fixes`
 
 **Added:**
- * T
+ * Menu action is now less limited.
+ * Added autosell_break quest.
+ * Added LobbyPresents quests.
+ * Added Citizens quests.
+ * Added UltraSkyWars quests.
+ * Added Benzimmer's KOTH quests.
+ * Added AuctionHouse Kludge quests.
+ * Added season finished options. (locking daily quests and/or locking all quests)
 
 **Fixed:**
- * T
+ * Fixed a multitude of issues related to the rewards menu.
+ * Fixed drawing past max tier option being inverted. 
+ * Fixed AuctionHouse Kludge quests.
+ * Fixed issue with shift-clicking a crafting quest.
+ * Fixed the `/bp open` for daily quests menu.
+ * Fixed API events.
 
 Release Date: 29/07/2020<br/>
 Notes: none
