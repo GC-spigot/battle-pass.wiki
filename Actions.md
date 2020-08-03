@@ -33,7 +33,7 @@ actions:
   - '[sound] {DOOR_CLOSE:3:2}'
 ```
 ***
-### Command Action
+### Command Action (Since v3.4)
 This will execute a command as the player it's triggered for.<br/>
 You can use %player% to use the player's name.<br/>
 Format: `[command] {the command}`<br/>
@@ -44,7 +44,7 @@ actions:
   - '[command] {some-command %player%}'
 ```
 ***
-### Console Command Action
+### Console Command Action (Since v3.4)
 This will execute a command **as the console**.<br/>
 You can use %player% to use the triggered player's name.<br/>
 Format: `[console-command] {some console command}`<br/>
