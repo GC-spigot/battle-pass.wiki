@@ -51,6 +51,6 @@ Format: `[console-command] {some console command}`<br/>
 Examples:<br/>
 ```yml
 actions:
-  - `[console-command] {bc &c%player% did some thing. IDK what.}`
-  - `[console-command] {lp user %player% parent add some-group server="skyblock"}`
+  - '[console-command] {bc &c%player% did some thing. IDK what.}'
+  - '[console-command] {lp user %player% parent add some-group server="skyblock"}'
 ```
