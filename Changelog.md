@@ -20,6 +20,7 @@ This page details all of the changes that are made to the plugin in each version
   * Updated to latest placeholderapi methods
   * Fixed issue related to data corruption and concurrency (this will not fix already broken data).
   * Players being able to take from menus when the plugin is disabled/they still have the menu open.
+  * Glide quest related issue.
 
 Release Date: 05/08/2020<br/>
 Notes: N/A
