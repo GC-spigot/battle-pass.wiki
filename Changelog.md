@@ -3,6 +3,29 @@ This page details all of the changes that are made to the plugin in each version
 
 ## Updates
 
+#### `3.4 - Small Additions & Verification`
+
+**Added**:
+  * Verification for quest unlocked in commands.
+  * [Command action.](https://github.com/titanlabs-mc/battle-pass/wiki/Actions)
+  * [Console command action.](https://github.com/titanlabs-mc/battle-pass/wiki/Actions)
+  * Set the pass of online players command.
+  * Set the pass of all players command.
+
+**Fixed:**
+  * If the start date is before the current date, week 1 will no longer be unlocked.
+  * Bug with doesnt-have-pass-item being required in the rewards menu.
+  * A visual issue with the require-previous-completion option.
+  * Fix issue with placeholderapi user not found after reloading.
+  * Updated to latest placeholderapi methods
+  * Fixed issue related to data corruption and concurrency (this will not fix already broken data).
+  * Players being able to take from menus when the plugin is disabled/they still have the menu open.
+
+Release Date: 05/08/2020<br/>
+Notes: N/A
+
+***
+
 #### `3.3 - Additions & Fixes`
 
 **Added:**
