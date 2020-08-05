@@ -3,6 +3,7 @@
 * [Timezones](https://github.com/titanlabs-mc/battle-pass/wiki/Timezones)
 * [Permissions](https://github.com/titanlabs-mc/battle-pass/wiki/Permissions)
 * [Commands](https://github.com/titanlabs-mc/battle-pass/wiki/Commands)
+* [Actions](https://github.com/titanlabs-mc/battle-pass/wiki/Actions)
 * [PlaceholderAPI](https://github.com/titanlabs-mc/battle-pass/wiki/PlaceholderAPI-Placeholders)
 * [Changelog](https://github.com/titanlabs-mc/battle-pass/wiki/Changelog)
 * [**Moving to v3**](https://github.com/titanlabs-mc/battle-pass/wiki/Moving-from-v2--to--v3)
