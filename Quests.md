@@ -53,6 +53,9 @@
    * **[bedwars1058_play_games]()** - Playing BedWars games.
    * **[bedwars1058_buy_items]()** - Buying items from the shop.
    * **[bedwars1058_buy_upgrades]()** - Buying team upgrades from the shop.
+ * **Benzimmer's KOTH**
+   * **[koth_capture]()** - Capture for X seconds (time in seconds is progress).
+   * **[koth_win_capture]()** - Win the capture of a point.
  * **[BuildBattle by Tigerpanzer](https://www.spigotmc.org/resources/44703/)**
    * **[buildbattle_join]()** - Join a game.
    * **[buildbattle_play]()** - Triggered for every player when a game starts.
