@@ -9,6 +9,8 @@ This page details all of the changes that are made to the plugin in each version
   * Added more logging points.
   * Added a cooldown to the daily quests refresh command.
   * Added the ability to use 'OR' for variables. Example: `variable: stone:0 OR cobblestone:0`
+  * Added daily quest lang messages.
+  * Added new season command. Command: `/bpa new season - Resets user tiers, pending rewards and points.`, use with caution.
   * Added glow on quest completion option. Example: 
 ```yaml
 current-season:
