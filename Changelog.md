@@ -9,12 +9,20 @@ This page details all of the changes that are made to the plugin in each version
   * Added more logging points.
   * Added a cooldown to the daily quests refresh command.
   * Added the ability to use 'OR' for variables. Example: `variable: stone:0 OR cobblestone:0`
+  * Added glow on quest completion option. Example: ```yaml
+current-season:
+    quest-glow-on-completion: true
+```
 
 **Fixed**:
   * Fixed small mistake with lang.
   * Fixed issue with placeholderapi.
+  * Fixed api events throwing errors.
+  * Fixed quest progression inconsistency. 
+  * Fixed placeholderapi quest not working.
+  * 
 
-Release Date: 05/08/2020<br/>
+Release Date: 19/08/2020<br/>
 Notes: N/A
 
 ***
