@@ -3,6 +3,22 @@ This page details all of the changes that are made to the plugin in each version
 
 ## Updates
 
+#### `3.5 - Additions & Fixes`
+
+**Added**:
+  * Added more logging points.
+  * Added a cooldown to the daily quests refresh command.
+  * Added the ability to use 'OR' for variables. Example: `variable: stone:0 OR cobblestone:0`
+
+**Fixed**:
+  * Fixed small mistake with lang.
+  * Fixed issue with placeholderapi.
+
+Release Date: 05/08/2020<br/>
+Notes: N/A
+
+***
+
 #### `3.4 - Small Additions & Verification`
 
 **Added**:
