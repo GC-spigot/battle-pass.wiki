@@ -23,7 +23,6 @@ current-season:
   * Fixed api events throwing errors.
   * Fixed quest progression inconsistency. 
   * Fixed placeholderapi quest not working.
-  * 
 
 Release Date: 19/08/2020<br/>
 Notes: N/A
