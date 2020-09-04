@@ -3,6 +3,27 @@ This page details all of the changes that are made to the plugin in each version
 
 ## Updates
 
+#### `3.6 - Additions & Fixes`
+
+**Added**:
+  * Catching errors on loading players if there were to be an issue.
+  * Clear quest data when executing the new season command.
+  * Recode how hooks work, fixing multiple issues.
+  * Automatically reward the first tier.
+  
+
+**Fixed**:
+  * Fixed a multitude of bugs on 1.16.
+  * Fixed error when material was null.
+  * Fix PlaceholderAPI error.
+  * Fix spelling mistake in config, that caused errors.
+
+Release Date: 04/09/2020<br/>
+Notes: N/A
+
+***
+
+
 #### `3.5 - Additions & Fixes`
 
 **Added**:
