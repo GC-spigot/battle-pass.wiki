@@ -3,14 +3,20 @@ This page details all of the changes that are made to the plugin in each version
 
 ## Updates
 
-#### `3.6 - Additions & Fixes`
+#### `3.7 - Additions & Fixes`
 
 **Added**:
-  * 
+  * Official 1.16.3 support.
+  * Added anti-abuse option to `block-break` and `block-place` quests. Example: `anti-abuse: true`
+  * BattlePass gives a better message if you have an outdated version of PlaceholderAPI, rather than an error.
   
 
 **Fixed**:
-  * 
+  * Fixed an issue with the user subcommand.
+  * Fixed lore-addons not being in order.
+  * Fixed order in quest registry. 
+  * Fix errors being thrown for invalid items in menus. 
+  * Fixed quest world whitelist and blacklist not working.
 
 Release Date: 28/09/2020<br/>
 Notes: N/A
