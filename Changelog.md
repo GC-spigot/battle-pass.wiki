@@ -6,6 +6,21 @@ This page details all of the changes that are made to the plugin in each version
 #### `3.6 - Additions & Fixes`
 
 **Added**:
+  * 
+  
+
+**Fixed**:
+  * 
+
+Release Date: 28/09/2020<br/>
+Notes: N/A
+
+***
+
+
+#### `3.6 - Additions & Fixes`
+
+**Added**:
   * Catching errors on loading players if there were to be an issue.
   * Clear quest data when executing the new season command.
   * Recode how hooks work, fixing multiple issues.
