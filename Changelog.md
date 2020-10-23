@@ -25,7 +25,7 @@ This page details all of the changes that are made to the plugin in each version
   * Fixed PlaceholderAPI error messages (overridden with a message telling you to update that isn't as scary).
 
 **Example of using holding:**
-```code
+```yaml
 variable:
   root: some_root
   holding:
