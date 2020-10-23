@@ -3,6 +3,20 @@ This page details all of the changes that are made to the plugin in each version
 
 ## Updates
 
+#### `3.8 - Additions & Fixes`
+
+**Added**:
+  * 
+  
+
+**Fixed**:
+  * 
+
+Release Date: 23/10/2020<br/>
+Notes: N/A
+
+***
+
 #### `3.7 - Additions & Fixes`
 
 **Added**:
@@ -22,22 +36,6 @@ Release Date: 28/09/2020<br/>
 Notes: N/A
 
 ***
-
-
-#### `3.8 - Additions & Fixes`
-
-**Added**:
-  * 
-  
-
-**Fixed**:
-  * 
-
-Release Date: 23/10/2020<br/>
-Notes: N/A
-
-***
-
 
 #### `3.6 - Additions & Fixes`
 
