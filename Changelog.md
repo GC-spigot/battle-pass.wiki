@@ -24,6 +24,16 @@ This page details all of the changes that are made to the plugin in each version
   * All logs in the console are now prefixed with [BattlePass] for consistency sake.
   * Fixed PlaceholderAPI error messages (overridden with a message telling you to update that isn't as scary).
 
+**Example of using holding:**
+```code
+variable:
+  root: some_root
+  holding:
+    item: shears:0 # (data must be included, even if 0)
+    name: 'Some item name' # Remember all these are optional, so you can have one, two or all.
+    amount: 2
+```
+
 Release Date: 23/10/2020<br/>
 Notes: N/A
 
