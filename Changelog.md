@@ -24,6 +24,21 @@ Notes: N/A
 ***
 
 
+#### `3.8 - Additions & Fixes`
+
+**Added**:
+  * 
+  
+
+**Fixed**:
+  * 
+
+Release Date: 23/10/2020<br/>
+Notes: N/A
+
+***
+
+
 #### `3.6 - Additions & Fixes`
 
 **Added**:
