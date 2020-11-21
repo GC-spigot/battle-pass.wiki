@@ -10,7 +10,9 @@
  * **[consume](#consume)** - Consume a consumable
  * **[craft](#craft)** - Craft items
  * **[damage-player](#damage-player)** - Deal damage to players
- * **[enchant](#enchant)** - Enchant an item
+ * **[enchant](#enchant)** - Enchant an item using an enchant table
+ * **[enchant-anvil]()** - Enchant an item using an anvil *(since v3.10)*
+ * **[enchant-all]()** - Enchant an item using an enchantment table OR anvil *(since v3.10)*
  * **[execute-command](#execute-command)** - Execute a command in chat
  * **[fish](#fish)** - Fishing
  * **[gain-experience](#gain-experience)** - Gain experience
@@ -26,7 +28,8 @@
  * **[kill-player](#kill-player)** - Kill players
  * **[login](#login) - Login**
  * **[milk](#milk)** - Milk a cow
- * ~~**[playtime]()** - Time played measured in seconds (Not Yet Implemented).~~
+ * **[playtime]()** - Time played measured in seconds. Must enable in `settings.yml`. *(since v3.10)*
+ * **[throw-projectile]()** - When a player throws any projectile (egg, snowball, etc..). *(since v3.10)*
  * **[regenerate](#regenerate)** - Regenerate health
  * **[ride-mob](#ride-mob)** - Ride a mob
  * **[shear](#shear)** - Shear a sheep
