@@ -11,8 +11,8 @@
  * **[craft](#craft)** - Craft items
  * **[damage-player](#damage-player)** - Deal damage to players
  * **[enchant](#enchant)** - Enchant an item using an enchant table
- * **[enchant-anvil]()** - Enchant an item using an anvil *(since v3.10)*
- * **[enchant-all]()** - Enchant an item using an enchantment table OR anvil *(since v3.10)*
+ * **[enchant-anvil](#enchant-anvil)** - Enchant an item using an anvil *(since v3.10)*
+ * **[enchant-all](#enchant-all)** - Enchant an item using an enchantment table OR anvil *(since v3.10)*
  * **[execute-command](#execute-command)** - Execute a command in chat
  * **[fish](#fish)** - Fishing
  * **[gain-experience](#gain-experience)** - Gain experience
@@ -28,8 +28,8 @@
  * **[kill-player](#kill-player)** - Kill players
  * **[login](#login) - Login**
  * **[milk](#milk)** - Milk a cow
- * **[playtime]()** - Time played measured in seconds. Must enable in `settings.yml`. *(since v3.10)*
- * **[throw-projectile]()** - When a player throws any projectile (egg, snowball, etc..). *(since v3.10)*
+ * **[playtime](#playtime)** - Time played measured in seconds. Must enable in `settings.yml`. *(since v3.10)*
+ * **[throw-projectile](#throw-projectile)** - When a player throws any projectile (egg, snowball, etc..). *(since v3.10)*
  * **[regenerate](#regenerate)** - Regenerate health
  * **[ride-mob](#ride-mob)** - Ride a mob
  * **[shear](#shear)** - Shear a sheep
@@ -203,7 +203,24 @@
 
 #### `enchant`
 **Triggered:** When a player enchants an item using an enchantment table.<br/><br/>
-**Variable:** The item enchanted.
+**Variables:**
+  - `root`: The name of the enchantment (see [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html))
+  - `level`: The level of the enchantment
+  - `cost`: The level cost of enchanting
+***
+
+#### `enchant-anvil`
+**Triggered:** When a player enchants an item using an anvil.<br/><br/>
+**Variables:**
+  - `root`: The name of the enchantment (see [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html))
+  - `level`: The level of the enchantment
+***
+
+#### `enchant-all`
+**Triggered:** When a player enchants an item using an enchantment table OR an anvil.<br/><br/>
+**Variables:**
+  - `root`: The name of the enchantment (see [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html))
+  - `level`: The level of the enchantment
 ***
 
 #### `execute-command`
@@ -286,6 +303,16 @@
 #### `milk`
 **Triggered:** When a player milks a cow.<br/><br/>
 **Variable:** none.
+***
+
+#### `playtime`
+**Triggered:** Progressed 1 for every second a user is online (done in 5 second chunks, you must enable this in the settings.yml)<br/><br/>
+**Variable:** none.
+***
+
+#### `throw-projectile`
+**Triggered:** When a player throws/shoots a projectile<br/><br/>
+**Variable:** The projectile thrown (see [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html)).
 ***
 
 #### `regenerate`
