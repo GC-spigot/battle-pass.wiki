@@ -13,6 +13,7 @@ actions:
   - '[menu](page = 1) {portal}' # If the page is 1, take them to the portal page
   - '[menu](page ! 1) {previous-page}' # If their page is not 1, take them to the previous page
   - '[menu] {next-page}' # Conditions are not required
+  - '[menu] {close}' # Closes their currently opened menu
 ```
 ***
 ### Message Action
