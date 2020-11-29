@@ -338,4 +338,468 @@
 #### `tame`
 **Triggered:** When a player tames a mob.<br/><br/>
 **Variable:** The type of entity tamed.
+
+***
+
+### External Quests
+
+#### ChestShop - `chestshop_create`
+**Triggered:** When a player creates a chest shop.<br/><br/>
+**Variable:** none.
+
+***
+
+#### ChestShop - `chestshop_buy`
+**Triggered:** When a player makes a purchase from a chest shop.<br/><br/>
+**Variable:** The owner of the chest shop's name.
+
+***
+
+#### ChestShop - `chestshop_sell`
+**Triggered:** When a player sells something from their chest shop.<br/><br/>
+**Variable:** The name of the client.
+
+***
+
+#### ChestShop - `chestshop_spend`
+**Triggered:** When a player makes a purchase from a chest shop - the cost is the progress.<br/><br/>
+**Variable:** The owner of the chest shop's name.
+
+***
+
+#### ChestShop - `chestshop_profit`
+**Triggered:** When a player sells something from their chest shop - the cost is the progress.<br/><br/>
+**Variable:** The name of the client.
+
+***
+
+#### AdvancedEnchantments - `advancedenchantments_enchant`
+**Triggered:** When a player enchants any item..<br/><br/>
+**Variable:** The level of the enchant *(yes I know you want the enchant, but that's not made available in the public API so I physically can't)*.
+
+***
+
+#### ASkyBlock - `askyblock_create_island`
+**Triggered:** When you create a skyblock island.<br/><br/>
+**Variable:** The name of the schematic of the island.
+
+***
+
+#### ASkyBlock - `askyblock_create_warp`
+**Triggered:** When you create an island warp.<br/><br/>
+**Variable:** none.
+
+***
+
+#### AuctionHouse by Kludgemonkey - `auctionhouse_list`
+**Triggered:** When a player lists an item on the auction house (progressed by the amount of said item).<br/><br/>
+**Variable:** The material of the item being listed.
+
+***
+
+#### AuctionHouse by Kludgemonkey - `auctionhouse_list_singular`
+**Triggered:** When a player lists an item on the auction house (only progressed by 1)<br/><br/>
+**Variable:** The material of the item being listed.
+
+***
+
+#### AuctionHouse by Kludgemonkey - `auctionhouse_buy`
+**Triggered:** When a player buys an item on the auction house (progressed by the amount of said item bought).<br/><br/>
+**Variable:** The material of the purchased item.
+
+***
+
+#### AuctionHouse by Kludgemonkey - `auctionhouse_buy_singular`
+**Triggered:** When a player buys an item on the auction house (only progressed by 1)<br/><br/>
+**Variable:** The material of the purchased item.
+
+***
+
+#### AuctionHouse by Kludgemonkey - `auctionhouse_sell`
+**Triggered:** When a player successfully sells an item on the auction house (progressed by the amount of said item sold).<br/><br/>
+**Variable:** The material of the sold item.
+
+***
+
+#### AuctionHouse by Kludgemonkey - `auctionhouse_sell_singular`
+**Triggered:** When a player successfully sells an item on the auction house (only progressed by 1).<br/><br/>
+**Variable:** The material of the sold item.
+
+***
+
+#### AuctionHouse by Kludgemonkey - `auctionhouse_profit`
+**Triggered:** When a listed item is sold - the amount of money you make from it is the progress.<br/><br/>
+**Variable:** The material of the sold item.
+
+***
+
+#### AuctionHouse by Kludgemonkey - `auctionhouse_spend`
+**Triggered:** When you purchase an item from the auction house - the amount of money spent is the progress.<br/><br/>
+**Variable:** The material of the item purchased.
+
+***
+
+#### AutoSell - `autosell_break`
+**Triggered:** When you break a block whilst autosell is enabled.<br/><br/>
+**Variable:** The material of the block broken.
+
+***
+
+#### BedWars1058 - `bedwars1058_break_beds`
+**Triggered:** When a player breaks a team's bed.<br/><br/>
+**Variable:** The team of the broken bed.
+
+***
+
+#### BedWars1058 - `bedwars1058_kill_players`
+**Triggered:** When a player kills an enemy player.<br/><br/>
+**Variable:** The cause of death (`UNKNOWN`, `EXPLOSION`, `VOID`, `PVP`, `PLAYER_SHOOT`)
+
+***
+
+#### BedWars1058 - `bedwars1058_buy_items`
+**Triggered:** When a player purchases an item.<br/><br/>
+**Variable:** none.
+
+***
+
+#### BedWars1058 - `bedwars1058_buy_upgrades`
+**Triggered:** When a player buys a team upgrade.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Benzimmer's KOTH - `koth_capture`
+**Triggered:** When a player captures a point for x time (the amount of time captured in seconds is the progress).<br/><br/>
+**Variable:** The name of the KOTH.
+
+***
+
+#### Benzimmer's KOTH - `koth_win_cap`
+**Triggered:** When a player wins the capture for a KOTH.<br/><br/>
+**Variable:** The name of the KOTH
+
+***
+
+#### BuildBattle by Tiger - `buildbattle_join`
+**Triggered:** When a player joins a BuildBattle game.<br/><br/>
+**Variable:** The name of the map.
+
+***
+
+#### BuildBattle by Tiger - `buildbattle_play`
+**Triggered:** When a player is in a game and it starts.<br/><br/>
+**Variable:** The name of the map.
+
+***
+
+#### BuildBattle by Tiger - `buildbattle_finish`
+**Triggered:** When a player is in a game when it finishes.<br/><br/>
+**Variable:** The name of the map.
+
+***
+
+#### ChatReaction - `chatreaction_win`
+**Triggered:** When a player wins a ChatReaction competition.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Citizens - `citizens_click`
+**Triggered:** When a player click a citizens NPC.<br/><br/>
+**Variable:** The name of the NPC.
+
+***
+
+#### Citizens - `citizens_damage`
+**Triggered:** When a player damages a citizens NPC (normally requires Sentinel).<br/><br/>
+**Variable:** The name of the NPC.
+
+***
+
+#### Citizens - `citizens_kill`
+**Triggered:** When a player kills a citizens NPC (normally requires Sentinel).<br/><br/>
+**Variable:** The name of the NPC.
+
+***
+
+#### Clans - `clans_create`
+**Triggered:** When a player creates a clan.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Clans - `clans_join`
+**Triggered:** When a player joins a clan.<br/><br/>
+**Variable:** none.
+
+***
+
+#### ClueScrolls - `cluescrolls_complete_clue`
+**Triggered:** When a player completes a clue.<br/><br/>
+**Variable:** The type of clue.
+
+***
+
+#### ClueScrolls - `cluescrolls_complete_scroll`
+**Triggered:** When a player completes a scroll.<br/><br/>
+**Variable:** The tier type.
+
+***
+
+#### CrateReloaded - `cratereloaded_open`
+**Triggered:** When a player opens a CrateReloaded crate.<br/><br/>
+**Variable:** The name of the crate opened.
+
+***
+
+#### CratesPlus - `cratesplus_open`
+**Triggered:** When a player opens a CratesPlus crate.<br/><br/>
+**Variable:** The name of the crate opened.
+
+***
+
+#### CrazyCrates - `crazycrates_open`
+**Triggered:** When a player opens a CrazyCrates crate.<br/><br/>
+**Variable:** The name of the crate opened.
+
+***
+
+#### CrazyEnvoy - `crazyenvoy_open_envoy`
+**Triggered:** When a player opens an envoy crate.<br/><br/>
+**Variable:** The name of the tier of crate.
+
+***
+
+#### CrazyEnvoy - `crazyenvoy_use_flare`
+**Triggered:** When a player uses an envoy flare to start an envoy.<br/><br/>
+**Variable:** none.
+
+***
+
+#### DiscordMinecraft - `discordminecraft_link` *(probably broken)*
+**Triggered:** When a links their discord account.<br/><br/>
+**Variable:** none.
+
+***
+
+#### FactionsUUID - `factions_kill_enemy`
+**Triggered:** When a player kills another person from an enemy faction.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Jobs - `jobs_join`
+**Triggered:** When a player joins a job.<br/><br/>
+**Variable:** The name of the job.
+
+***
+
+#### Jobs - `jobs_gain_exp`
+**Triggered:** When a player gains experience (progress is the exp gained).<br/><br/>
+**Variable:** The name of the player's job.
+
+***
+
+#### Jobs - `jobs_level_up`
+**Triggered:** When a player levels up (progress is set to this level).<br/><br/>
+**Variable:** The name of the player's job.
+
+***
+
+#### Lands - `lands_join`
+**Triggered:** When a player joins a land.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Lands - `lands_leave`
+**Triggered:** When a player leaves a land.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Lands - `lands_create`
+**Triggered:** When a player creates a land.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Lands - `lands_disband`
+**Triggered:** When a player disbands their land.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Lands - `lands_invites`
+**Triggered:** When a player is invited to a land.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Lands - `lands_claim_chunk`
+**Triggered:** When a player claims a chunk for their land.<br/><br/>
+**Variable:** none.
+
+***
+
+#### LobbyPresents by Poompk - `lobbypresents_find`
+**Triggered:** When a player finds a present.<br/><br/>
+**Variable:** The ID of the present.
+
+***
+
+#### MoneyHunters - `moneyhunters_level_up`
+**Triggered:** When a player levels up (the progress is set to their level).<br/><br/>
+**Variable:** The name of their job.
+
+***
+
+#### MoneyHunters - `moneyhunters_gain_exp`
+**Triggered:** When a player tames a mob (the progress is increased by the given xp).<br/><br/>
+**Variable:** The name of their job.
+
+***
+
+#### MythicMobs - `mythicmobs_kill_mob`
+**Triggered:** When a player kills a MythicMobs mob.<br/><br/>
+**Variable:** The name of the type of mob.
+
+***
+
+#### PlaceholderAPI - `placeholderapi_match_<PLACEHOLDER>`
+**Description:** When the placeholder is resolved for the player, it will progress if the variable is the same as what the placeholder resolves to. E.g if the type was as `placeholderapi_match_essentials_flying` and the variable was true, if the player was flying the quest would progress.
+
+***
+
+#### PlaceholderAPI - `placeholderapi_integer_<PLACEHOLDER>`
+**Description:** Resolves the placeholder for the player and sets the progress of the quest to the value of the placeholder (**the resolved value must be an integer, e.g 342653476**). An example would be the type as `placeholderapi_integer_gemseconomy_balance_default` with the variable none and the required progress 10000. When they get 10000 gems it will be completed.<br/><br/>
+**Variable:** none.
+
+***
+
+#### PlotSquared - `plotsquared_claim`
+**Triggered:** When a player claims their plot.<br/><br/>
+**Variable:** none.
+
+***
+
+#### PlotSquared - `plotsquared_visit`
+**Triggered:** When a player visits another player's plot.<br/><br/>
+**Variable:** The owner of the plot's username or `none` if not found.
+
+***
+
+#### PlotSquared - `plotsquared_trust_player`
+**Triggered:** When a player trusts another player.<br/><br/>
+**Variable:** none.
+
+***
+
+#### PlotSquared - `plotsquared_become_trusted`
+**Triggered:** When a player becomes trusted on another player's plot.<br/><br/>
+**Variable:** none.
+
+***
+
+#### PlotSquared - `plotsquared_rate`
+**Triggered:** When a player rates another player's plot.<br/><br/>
+**Variable:** none.
+
+***
+
+#### PlotSquared - `plotsquared_teleport`
+**Triggered:** When a player teleports to a plot.<br/><br/>
+**Variable:** The owner of the plot's username or `none` if not found.
+
+***
+
+#### ProCosmetics - `procosmetics_spend`
+**Triggered:** When a player spends coins on a cosmetic or treasure chest (the progress is the amount spent).<br/><br/>
+**Variable:** `treasure-chest` or `cosmetic` depending on what was bought.
+
+***
+
+#### ProCosmetics - `procosmetics_buy_treasure`
+**Triggered:** When a player buys a treasure.<br/><br/>
+**Variable:** The name of the treasure.
+
+***
+
+#### ProCosmetics - `procosmetics_open_treasure`
+**Triggered:** When a player opens a treasure.<br/><br/>
+**Variable:** The name of the treasure.
+
+***
+
+#### ProCosmetics - `procosmetics_buy_cosmetic`
+**Triggered:** When a player buys a cosmetic.<br/><br/>
+**Variable:** The type of cosmetic.
+
+***
+
+#### Shopkeepers - `shopkeepers_trade`
+**Triggered:** When a player trades with a shopkeeper.<br/><br/>
+**Variable:** The UUID of the shopkeeper.
+
+***
+
+#### Shopkeepers - `shopkeepers_open`
+**Triggered:** When a player opens a shopkeeper.<br/><br/>
+**Variable:** The UUID of the shopkeeper.
+
+***
+
+#### Plugin - `plugin_`
+**Triggered:** When a player tames a mob.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Plugin - `plugin_`
+**Triggered:** When a player tames a mob.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Plugin - `plugin_`
+**Triggered:** When a player tames a mob.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Plugin - `plugin_`
+**Triggered:** When a player tames a mob.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Plugin - `plugin_`
+**Triggered:** When a player tames a mob.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Plugin - `plugin_`
+**Triggered:** When a player tames a mob.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Plugin - `plugin_`
+**Triggered:** When a player tames a mob.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Plugin - `plugin_`
+**Triggered:** When a player tames a mob.<br/><br/>
+**Variable:** none.
+
+***
+
+#### Plugin - `plugin_`
+**Triggered:** When a player tames a mob.<br/><br/>
+**Variable:** none.
+
 ***
