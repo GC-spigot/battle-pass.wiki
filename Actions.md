@@ -5,6 +5,7 @@ BattlePass is powered in a lot of places by actions. Be aware that options like 
 ### Menu Action
 The menu action can be used to open a menu for a player anywhere or if they have a menu open, go to the previous or next page.<br/>
 The menu action also supports conditions. `=` is used to represent something being the same, `!` to represent when something is different.<br/>
+Additionally, instead of using the menu name, you can also use `close` to close their currently open menu.<br/>
 Format: `[menu](condition) {menu-name}`<br/>
 Examples:
 ```yml
