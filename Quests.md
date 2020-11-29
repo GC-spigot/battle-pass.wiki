@@ -1,4 +1,4 @@
-## Internal Quest Types (32)
+## Internal Quest Types (36)
  * **[block-break](#block-break)** - Break blocks
  * **[block-place](#block-place)** - Place blocks
  * **[chat](#chat)** - Say something in chat
@@ -37,91 +37,104 @@
  * **[tame](#tame)** - Tame a pet (Ocelot/Wolf)
 
 ## External Quest Type (76)
- * **AdvancedEnchantments**
-   * **[advancedenchantments_enchant]()** - Adding a custom enchant to an item.
- * **ASkyBlock**
-   * **[askyblock_create_island]()** - Creating an island.
-   * **[askyblock_warp]()** - When a player creates a warp.
- * **AuctionHouse by Kludge**
-   * **[auctionhouse_kludge_list]()** - Listing an item on the auction house.
-   * **[auctionhouse_kludge_sell]()** - Successfully selling an item on the auction house.
-   * **[auctionhouse_kludge_buy]()** - Buying an item from the auction house.
-   * **[auctionhouse_kludge_profit]()** - Making x money from selling.
-   * **[auctionhouse_kludge_spend]()** - Spending x money on the auction house.
- * **AutoSell** - Since v3.2.1
-   * **[autosell_break]()** - Alternative to block_break when autosell is applied (autosell breaks the normal quest).
- * **BedWars1058**
-   * **[bedwars1058_break_beds]()** - Breaking the beds of other teams.
-   * **[bedwars1058_kill_players]()** - Killing opponents.
-   * **[bedwars1058_play_games]()** - Playing BedWars games.
-   * **[bedwars1058_buy_items]()** - Buying items from the shop.
-   * **[bedwars1058_buy_upgrades]()** - Buying team upgrades from the shop.
- * **Benzimmer's KOTH**
-   * **[koth_capture]()** - Capture for X seconds (time in seconds is progress).
-   * **[koth_win_cap]()** - Win the capture of a point.
- * **[BuildBattle by Tigerpanzer](https://www.spigotmc.org/resources/44703/)**
-   * **[buildbattle_join]()** - Join a game.
-   * **[buildbattle_play]()** - Triggered for every player when a game starts.
-   * **[buildbattle_finish]()** - Triggered for every player when a game finishes.
- * **ChatReaction**
-   * **[chatreaction_win]()** - Winning chat reaction games (repeat/unscramble).
  * **ChestShop**
-   * **[chestshop_buy]()** - Buying items from a player's chest shop.
-   * **[chestshop_sell]()** - Selling items to another player via a chest shop.
-   * **[chestshop_spend]()** - Spending money at a chest shop.
-   * **[chestshop_profit]()** - Making money from a chest shop.
-   * **[chestshop_create]()** - Placing/creating a chest shop.
-   * **[chestshop_destroy]()** - Destroying a chest shop.
+   * **[chestshop_create](#chestshop---chestshop_create)** - Placing/creating a chest shop.
+   * **[chestshop_buy](#chestshop---chestshop_buy)** - Buying items from a player's chest shop.
+   * **[chestshop_sell](#chestshop---chestshop_sell)** - Selling items to another player via a chest shop.
+   * **[chestshop_spend](#chestshop---chestshop_spend)** - Spending money at a chest shop.
+   * **[chestshop_profit](s#chestshop---chestshop_profit)** - Making money from a chest shop.
+   * **[chestshop_destroy](#chestshop---chestshop_destroy)** - Destroying a chest shop.
+ * **AdvancedEnchantments**
+   * **[advancedenchantments_enchant](#advancedenchantments---advancedenchantments_enchant)** - Adding a custom enchant to an item.
+ * **ASkyBlock**
+   * **[askyblock_create_island](#askyblock---askyblock_create_island)** - Creating an island.
+   * **[askyblock_create_warp](#askyblock---askyblock_create_warp)** - When a player creates a warp.
+ * **AuctionHouse by Kludge**
+   * **[auctionhouse_kludge_list](#auctionhouse-by-kludgemonkey---auctionhouse_list)** - Listing an item on the auction house.
+   * **[auctionhouse_kludge_list_singular](#auctionhouse-by-kludgemonkey---auctionhouse_list_singular)** - Listing an item on the auction house.
+   * **[auctionhouse_kludge_buy](#auctionhouse-by-kludgemonkey---auctionhouse_buy)** - Buying an item from the auction house.
+   * **[auctionhouse_kludge_buy_singular](#auctionhouse-by-kludgemonkey---auctionhouse_buy_singular)** - Buying an item from the auction house.
+   * **[auctionhouse_kludge_sell](#auctionhouse-by-kludgemonkey---auctionhouse_sell)** - Successfully selling an item on the auction house.
+   * **[auctionhouse_kludge_sell_singular](#auctionhouse-by-kludgemonkey---auctionhouse_sell_singular)** - Successfully selling an item on the auction house.
+   * **[auctionhouse_kludge_profit](#auctionhouse-by-kludgemonkey---auctionhouse_profit)** - Making x money from selling.
+   * **[auctionhouse_kludge_spend](#auctionhouse-by-kludgemonkey---auctionhouse_spend)** - Spending x money on the auction house.
+ * **AutoSell**
+   * **[autosell_break](#autosell---autosell_break)** - Alternative to block_break when autosell is applied (autosell breaks the normal quest).
+ * **BedWars1058**
+   * **[bedwars1058_break_beds](#bedwars1058---bedwars1058_break_beds)** - Breaking the beds of other teams.
+   * **[bedwars1058_kill_players](#bedwars1058---bedwars1058_kill_players)** - Killing opponents.
+   * **[bedwars1058_play_games](#bedwars1058---bedwars1058_play_games)** - Playing BedWars games.
+   * **[bedwars1058_buy_items](#bedwars1058---bedwars1058_buy_items)** - Buying items from the shop.
+   * **[bedwars1058_buy_upgrades](#bedwars1058---bedwars1058_buy_upgrades)** - Buying team upgrades from the shop.
+ * **Benzimmer's KOTH**
+   * **[koth_capture](#benzimmers-koth---koth_capture)** - Capture for X seconds (time in seconds is progress).
+   * **[koth_win_cap](#benzimmers-koth---koth_win_cap)** - Win the capture of a point.
+ * **[BuildBattle by Tigerpanzer](https://www.spigotmc.org/resources/44703/)**
+   * **[buildbattle_join](#buildbattle-by-tiger---buildbattle_join)** - Join a game.
+   * **[buildbattle_play](#buildbattle-by-tiger---buildbattle_play)** - Triggered for every player when a game starts.
+   * **[buildbattle_finish](#buildbattle-by-tiger---buildbattle_finish)** - Triggered for every player when a game finishes.
+ * **ChatReaction**
+   * **[chatreaction_win](#chatreaction---chatreaction_win)** - Winning chat reaction games (repeat/unscramble).
  * **Citizens**
-   * **[citizens_click]()** - Clicking a citizens NPC.
+   * **[citizens_click](#citizens---citizens_click)** - Clicking a citizens NPC.
+   * **[citizens_damage](#citizens---citizens_damage)** - Damaging a citizens NPC.
+   * **[citizens_kill](#citizens---citizens_kill)** - Killing a citizens NPC.
  * **Clans**
-   * **[clans_create]()** - Creating a clan.
-   * **[clans_join]()** - Joining a clan.
+   * **[clans_create](#clans---clans_create)** - Creating a clan.
+   * **[clans_join](#clans---clans_join)** - Joining a clan..
+ * **ClueScrolls**
+   * **[cluescrolls_complete_clue](cluescrolls---cluescrolls_complete_clue)** - Complete a clue.
+   * **[cluescrolls_complete_scroll](cluescrolls---cluescrolls_complete_scroll)** - Complete a scroll.
  * **CrateReloaded**
-   * **[cratereloaded_open]()** - Opening a crate.
+   * **[cratereloaded_open](#cratereloaded---cratereloaded_open)** - Opening a crate.
  * **CratesPlus**
-   * **[cratesplus_open]()** - Opening a crate.
+   * **[cratesplus_open](#cratesplus---cratesplus_open)** - Opening a crate.
  * **CrazyCrates**
-   * **[crazycrates_open]()** - Opening a crate.
+   * **[crazycrates_open](#crazycrates---crazycrates_open)** - Opening a crate.
  * **CrazyEnvoy**
-   * **[crazyenvoy_use_flare]()** - Using a flare to start an envoy.
-   * **[crazyenvoy_open_envoy]()** - Opening an envoy crate/drop.
+   * **[crazyenvoy_open_envoy](#crazyenvoy---crazyenvoy_open_envoy)** - Opening an envoy crate/drop.
+   * **[crazyenvoy_use_flare](#crazyenvoy---crazyenvoy_use_flate)** - Using a flare to start an envoy.
  * **DiscordMinecraft**
-   * **[discordminecraft_link]()** - Linking your Discord account with Minecraft.
+   * **[discordminecraft_link](#discordminecraft---discordminecraft_link-probably-broken)** - Link your Discord account to Minecraft.
  * **FactionsUUID**
    * **[~~factionsuuid_kill_enemy~~]()** - **Disabled due to name issues**
  * **Jobs**
-   * **[jobs_join]()** - Joining a job.
-   * **[jobs_gain_exp]()** - Gaining experience from working.
-   * **[jobs_level_up]()** - Leveling up.
- * **KoTH (King of The Hill)**
-   * **[koth_win_cap]** - Win a KoTH and be the capping player.
-   * **[koth_capture]** - Capture a KoTH for X seconds (increments on time).
+   * **[jobs_join](#jobs---jobs_join)** - Joining a job.
+   * **[jobs_gain_exp](#jobs---jobs_gain_exp)** - Gaining experience from working.
+   * **[jobs_level_up](#jobs---jobs_level_up)** - Leveling up.
+ * **Lands**
+   * **[lands_join](#lands---lands_join)** - Join a land.
+   * **[lands_leave](#lands---lands_leave)** - Leave a land.
+   * **[lands_create](#lands---lands_create)** - Create a land.
+   * **[lands_disband](#lands---lands_disband)** - Disband a land.
+   * **[lands_invited](#lands---lands_invited)** - Be invited to a land.
+   * **[lands_claim_chunk](#lands---lands_claim_chunk)** - Claim a chunk for your land.
+ * **LobbyPresents**
+   * **[lobbypresents_find](#lobbypresents-by-poompk---lobbypresents_find)** - Find a lobby present.
  * **MoneyHunters**
-   * **[moneyhunters_level_up]()** - Leveling up.
-   * **[moneyhunters_gain_exp]()** - Gaining experience from working.
+   * **[moneyhunters_level_up](#moneyhunters---moneyhunters_level_up)** - Leveling up.
+   * **[moneyhunters_gain_exp](#moneyhunters---moneyhunters_gain_exp)** - Gaining experience from working.
  * **MythicMobs**
-   * **[mythicmobs_kill_mob]()** - Killing a MythicMobs mob.
- * **NuVotifier**
-   * **[votifier_vote]()** - Voting.
+   * **[mythicmobs_kill_mob](#mythicmobs---mythicmobs_kill_mob)** - Killing a MythicMobs mob.
  * **PlaceholderAPI**
-   * **[placeholderapi_match_{placeholder}]()** - The variable must match what is resolved from the placeholder.
-   * **[placeholderapi_integer_{placeholder}]()** - The number resolved from the placeholder will be set to the progress.
+   * **[placeholderapi_match_placeholder](#placeholderapi---placeholderapi_match_placeholder)** - Value must match the variable
+   * **[placeholderapi_integer_placeholder](#placeholderapi---placeholderapi_integer_placeholder)** - Placeholder will be set to progress.
  * **PlotSquared**
-   * **[plotsquared_claim]()** - Claim a PlotSquared plot.
-   * **[plotsquared_visit]()** - Visit a player's plot.
-   * **[plotsquared_trust_player]()** - Trust another player.
-   * **[plotsquared_become_trusted]()** - Become a trusted player (must be online).
-   * **[plotsquared_rate]()** - Rate a player's plot.
-   * **[plotsquared_teleport]()** - Teleport to a player's plot.
+   * **[plotsquared_claim](#plotsquared---plotsquared_claim)** - Claim a PlotSquared plot.
+   * **[plotsquared_visit](#plotsquared---plotsquared_visit)** - Visit a player's plot.
+   * **[plotsquared_trust_player](#plotsquared---plotsquared_trust_player)** - Trust another player.
+   * **[plotsquared_become_trusted](#plotsquared---plotsquared_become_trusted)** - Become a trusted player (must be online).
+   * **[plotsquared_rate](#plotsquared---plotsquared_rate)** - Rate a player's plot.
+   * **[plotsquared_teleport](#plotsquared---plotsquared_teleport)** - Teleport to a player's plot.
  * **ProCosmetics**
-   * **[procosmetics_buy_cosmetic]()** - Buying cosmetics from ProCosmetics.
-   * **[procosmetics_buy_treasure]()** - Buying treasures from ProCosmetics.
-   * **[procosmetics_open_treasure]()** - Opening treasures from ProCosmetics.
- * **Shopkeepers** (Since v3.2)
-   * **[skopkeepers_trade]()** - Trade an item with a shopkeeper.
-   * **[skopkeepers_open]()** - Open a shopkeeper's GUI.
- * **[SkillAPI](https://www.spigotmc.org/resources/skillapi.4824/)** (Since v3.2)
+   * **[procosmetics_spend](procosmetics---procosmetics_spend)** - Spend X amount on cosmetics.
+   * **[procosmetics_buy_treasure](#procosmetics---procosmetics_buy_treasure)** - Buying treasures from ProCosmetics.
+   * **[procosmetics_open_treasure](#procosmetics---procosmetics_open_treasure)** - Opening treasures from ProCosmetics.
+   * **[procosmetics_buy_cosmetic](#procosmetics---procosmetics_buy_cosmetic)** - Buying cosmetics from ProCosmetics.
+ * **Shopkeepers**
+   * **[skopkeepers_trade](#shopkeepers---shopkeepers_trade)** - Trade an item with a shopkeeper.
+   * **[skopkeepers_open](#shopkeepers---shopkeepers_open)** - Open a shopkeeper's GUI.
+ * **[SkillAPI](https://www.spigotmc.org/resources/skillapi.4824/)**
    * **[skillapi_damage]()** - Damage someone with a skill.
    * **[skillapi_combo]()** - Get an x hit combo (combo length is progress).
    * **[skillapi_upgrade]()** - Upgrade a skill.
@@ -129,6 +142,9 @@
    * **[skillapi_loose_mana]()** - When you loose mana for any reason.
    * **[skillapi_reach_level]()** - When you reach x level (level is the progress).
    * **[skillapi_change_class]()** - When you change your class.
+ * **Subside KoTH (King of The Hill)**
+   * **[koth_win_cap]()** - Win a KoTH and be the capping player.
+   * **[koth_capture]()** - Capture a KoTH for X seconds (increments on time).
  * **StrikePractice**
    * **[strikepractice_host_events]()** - Hosting an event for others to play.
    * **[strikepractice_play_games]()** - Playing matches.
@@ -148,7 +164,8 @@
    * **[uskyblock_invited]()** - Being invited to an island.
    * **[uskyblock_join]()** - Joining an island.
    * **[uskyblock_island_chat]()** - Talking in the island chat.
-
+ * **Votifier**
+   * **[votifier_vote]()** - Just... vote lol
 ***
 
 #### `block-place`
@@ -631,7 +648,7 @@
 
 ***
 
-#### Lands - `lands_invites`
+#### Lands - `lands_invited`
 **Triggered:** When a player is invited to a land.<br/><br/>
 **Variable:** none.
 
