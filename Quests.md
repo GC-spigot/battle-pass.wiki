@@ -36,7 +36,7 @@
  * **[smelt](#smelt)** - Smelt an item in a furnace
  * **[tame](#tame)** - Tame a pet (Ocelot/Wolf)
 
-## External Quest Type (76)
+## External Quest Type (94)
  * **ChestShop**
    * **[chestshop_create](#chestshop---chestshop_create)** - Placing/creating a chest shop.
    * **[chestshop_buy](#chestshop---chestshop_buy)** - Buying items from a player's chest shop.
