@@ -20,6 +20,10 @@ Gives the ID of the pass the player currently has (internal name).
 Displays the amount of quests a user has currently completed.
 
 ***
+### `%battlepass_completed_quests_CATEGORY%` - Since 3.10
+Displays the amount of quests a user has currently completed in a specific category. If in a menu where the %week% placeholder is available, it is sometimes possible to do `%battlepass_completed_quests_week-%week%%` to display quests done in that week.
+
+***
 ### `%battlepass_quest_amount%` - Since 3.10
 Gives the total amount of quests in the battlepass.
 
