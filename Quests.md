@@ -1,3 +1,5 @@
+**[Guide on setting up and using variables](https://github.com/titanlabs-mc/battle-pass/wiki/Setting-Up-and-Using-Variables)**
+
 ## Internal Quest Types (36)
  * **[block-break](#block-break)** - Break blocks
  * **[block-place](#block-place)** - Place blocks
@@ -222,6 +224,7 @@
 **Triggered:** When a player enchants an item using an enchantment table.<br/><br/>
 **Variables:**
   - `root`: The name of the enchantment (see [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html))
+  - `item`: The material of the enchanted item (e.g `diamond_sword`)
   - `level`: The level of the enchantment
   - `cost`: The level cost of enchanting
 ***
@@ -230,6 +233,7 @@
 **Triggered:** When a player enchants an item using an anvil.<br/><br/>
 **Variables:**
   - `root`: The name of the enchantment (see [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html))
+  - `item`: The material of the enchanted item (e.g `diamond_sword`)
   - `level`: The level of the enchantment
 ***
 
