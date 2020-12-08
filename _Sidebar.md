@@ -1,5 +1,6 @@
 * [Home](https://github.com/titanlabs-mc/battle-pass/wiki)
 * [Quest Types](https://github.com/titanlabs-mc/battle-pass/wiki/Quests)
+  * [Variables/Sub-Variables](https://github.com/titanlabs-mc/battle-pass/wiki/Setting-Up-and-Using-Variables)
 * [Timezones](https://github.com/titanlabs-mc/battle-pass/wiki/Timezones)
 * [Permissions](https://github.com/titanlabs-mc/battle-pass/wiki/Permissions)
 * [Commands](https://github.com/titanlabs-mc/battle-pass/wiki/Commands)
