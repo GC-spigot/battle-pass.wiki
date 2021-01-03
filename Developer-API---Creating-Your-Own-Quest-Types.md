@@ -38,9 +38,9 @@ QuestRegistry questRegistry = BattlePlugin.getApi().getQuestRegistry();
 
 Internal:
 ```java
-questRegistry.registerQuests(instance -> new BlockBreakQuest(instance));
+questRegistry.quest(instance -> new BlockBreakQuest(instance));
 ```
 External:
 ```java
-questRegistry.registerHook("pluginname", instance -> new BlockBreakQuest(instance));
+questRegistry.hook("pluginname", instance -> new BlockBreakQuest(instance));
 ```
