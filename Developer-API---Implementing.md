@@ -23,5 +23,5 @@ Implementing using Maven:
 ```
 
 You may also want to read:
-  * [Developer API - Creating Your Own Quest Types](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Developer-API---Creating-Your-Own-Quest-Types)
-  * [Developer API - General API Methods](https://github.com/Hyfe-JavaDebug/battlepass-wiki-v3/wiki/Developer-API---General-API-Methods)
+  * [Developer API - Creating Your Own Quest Types](https://github.com/titanlabs-mc/battle-pass/wiki/Developer-API---Creating-Your-Own-Quest-Types)
+  * [Developer API - General API Methods](https://github.com/titanlabs-mc/battle-pass/wiki/Developer-API---General-API-Methods)
