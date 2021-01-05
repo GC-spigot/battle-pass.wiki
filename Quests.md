@@ -233,7 +233,7 @@
 **Triggered:** When a player enchants an item using an anvil.<br/><br/>
 **Variables:**
   - `root`: The name of the enchantment (see [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/enchantments/Enchantment.html))
-  - `item`: The material of the enchanted item (e.g `diamond_sword`)
+  - `item`: The material of the enchanted item, upper case (e.g `DIAMOND_SWORD`)
   - `level`: The level of the enchantment
 ***
 
