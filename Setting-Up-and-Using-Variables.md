@@ -49,10 +49,11 @@ variable:
     item: golden_pickaxe:0
 ```
 ***
-`enchant-anvil`
+`enchant-all`
 ```yml
 variable:
   root: SOUL_SPEED
+  item: diamond_sword
   level: 3
 ```
 This quest is to enchant an item with soul speed 3 using an anvil.
