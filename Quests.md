@@ -38,7 +38,7 @@
  * **[smelt](#smelt)** - Smelt an item in a furnace
  * **[tame](#tame)** - Tame a pet (Ocelot/Wolf)
 
-## External Quest Type (94)
+## External Quest Type (94+)
  * **ChestShop**
    * **[chestshop_create](#chestshop---chestshop_create)** - Placing/creating a chest shop.
    * **[chestshop_buy](#chestshop---chestshop_buy)** - Buying items from a player's chest shop.
@@ -133,6 +133,13 @@
    * **[procosmetics_buy_treasure](#procosmetics---procosmetics_buy_treasure)** - Buying treasures from ProCosmetics.
    * **[procosmetics_open_treasure](#procosmetics---procosmetics_open_treasure)** - Opening treasures from ProCosmetics.
    * **[procosmetics_buy_cosmetic](#procosmetics---procosmetics_buy_cosmetic)** - Buying cosmetics from ProCosmetics.
+ * **ShopGui+**
+   * **[shopguiplus_buy]()** - When you purchase an item from the shop. The progress will be the amount purchased.
+   * **[shopguiplus_buy_single]()** - When you purchase an item from the shop. The progress will always be 1 per transaction.
+   * **[shopguiplus_spend]()** - When you purchase an item from the shop. The progress will be however much it cost the player.
+   * **[shopguiplus_sell]()** - When you sell an item to the shop. The progress will be the amount sold.
+   * **[shopguiplus_sell_single]()** - When you sell an item to the shop. The progress will always be 1 per transaction.
+   * **[shopguiplus_profit]()** - When you sell an item to the shop. The progress will be however much the player gained.
  * **Shopkeepers**
    * **[skopkeepers_trade](#shopkeepers---shopkeepers_trade)** - Trade an item with a shopkeeper.
    * **[skopkeepers_open](#shopkeepers---shopkeepers_open)** - Open a shopkeeper's GUI.
@@ -756,6 +763,60 @@
 #### ProCosmetics - `procosmetics_buy_cosmetic`
 **Triggered:** When a player buys a cosmetic.<br/><br/>
 **Variable:** The type of cosmetic.
+
+***
+
+#### ShopGuiPlus - `shopguiplus_buy`
+**Triggered:** When a player purchases an item from the shop. The progress will be the amount of items purchased<br/><br/>
+**Variables:**
+  - `root`: The item that was purchased (e.g iron_sword:0)
+  - `shop`: The ID of the shop the item was purchased from (e.g foodstuffs) 
+  - `itemId`: The ID of the item in the shop (e.g 2, 6, or 8)
+
+***
+
+#### ShopGuiPlus - `shopguiplus_buy_singular`
+**Triggered:** When a player purchases an item from the shop. The progress will always be 1<br/><br/>
+**Variables:**
+  - `root`: The item that was purchased (e.g iron_sword:0)
+  - `shop`: The ID of the shop the item was purchased from (e.g foodstuffs) 
+  - `itemId`: The ID of the item in the shop (e.g 2, 6, or 8)
+
+***
+
+#### ShopGuiPlus - `shopguiplus_spend`
+**Triggered:** When a player purchases an item from the shop. The progress will be the amount it cost the user rounded up to the nearest real number (2.4 -> 3)<br/><br/>
+**Variables:**
+  - `root`: The item that was purchased (e.g iron_sword:0)
+  - `shop`: The ID of the shop the item was purchased from (e.g foodstuffs) 
+  - `itemId`: The ID of the item in the shop (e.g 2, 6, or 8)
+
+***
+
+#### ShopGuiPlus - `shopguiplus_sell`
+**Triggered:** When a player sells an item to the shop. The progress will be the amount of items sold.<br/><br/>
+**Variables:**
+  - `root`: The item that was purchased (e.g iron_sword:0)
+  - `shop`: The ID of the shop the item was purchased from (e.g foodstuffs) 
+  - `itemId`: The ID of the item in the shop (e.g 2, 6, or 8)
+
+***
+
+#### ShopGuiPlus - `shopguiplus_sell_singular`
+**Triggered:** When a player sells an item to the shop. The progress will always be 1.<br/><br/>
+**Variables:**
+  - `root`: The item that was purchased (e.g iron_sword:0)
+  - `shop`: The ID of the shop the item was purchased from (e.g foodstuffs) 
+  - `itemId`: The ID of the item in the shop (e.g 2, 6, or 8)
+
+***
+
+#### ShopGuiPlus - `shopguiplus_profit`
+**Triggered:** When a player sells an item to the shop. The progress will be the amount it cost the user rounded up to the nearest real number (2.4 -> 3)<br/><br/>
+**Variables:**
+  - `root`: The item that was purchased (e.g iron_sword:0)
+  - `shop`: The ID of the shop the item was purchased from (e.g foodstuffs) 
+  - `itemId`: The ID of the item in the shop (e.g 2, 6, or 8)
 
 ***
 
