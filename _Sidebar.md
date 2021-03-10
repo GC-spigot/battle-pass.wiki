@@ -1,3 +1,4 @@
+Wiki has moved to: [https://battlepass.advancedplugins.net](https://battlepass.advancedplugins.net)
 * [Home](https://github.com/titanlabs-mc/battle-pass/wiki)
 * [Quest Types](https://github.com/titanlabs-mc/battle-pass/wiki/Quests)
   * [Variables/Sub-Variables](https://github.com/titanlabs-mc/battle-pass/wiki/Setting-Up-and-Using-Variables)
