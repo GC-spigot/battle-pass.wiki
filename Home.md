@@ -1,3 +1,5 @@
+#Wiki has been moved to [https://battlepass.advancedplugins.net](https://battlepass.advancedplugins.net)
+
 ![](https://i.imgur.com/FNsD4h0.png)
 
 ## Summary
